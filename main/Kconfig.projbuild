@@ -1,0 +1,10 @@
+menu "PIR Motion Sensor Configuration"
+
+    config PIR_DATA_PIN
+        int "PIR Data Pin"
+        default 3
+        help
+            GPIO number for PIR motion sensor OUT pin.
+            For Waveshare ESP32-H2-Zero, GPIO3 is a good choice.
+
+endmenu
